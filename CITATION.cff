@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "causal-quantum-gravity"
+authors:
+  - family-names: Trindade
+    given-names: Rafael
+type: software
+version: 0.1.0
